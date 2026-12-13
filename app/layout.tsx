@@ -60,6 +60,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 			className={`${adobeTextPro.variable} ${soehneMono.variable} ${untitledSans.variable}`}
 		>
 			<head>
+				<meta name="google-adsense-account" content="ca-pub-0175657744917151" />
 				{gtagSnippet && (
 					<>
 						<script async src={GTAG_URL} />
